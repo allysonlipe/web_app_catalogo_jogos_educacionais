@@ -1,0 +1,1097 @@
+[
+  {
+    "nome": "Roleta dos Substantivos (QUIZ)",
+    "componente": [
+      "Língua Portuguesa"
+    ],
+    "conceito_explorado": [
+      "Substantivos comuns e próprios",
+      "flexões de gênero, número e grau",
+      "produção de frases"
+    ],
+    "habilidades": [
+      "EF06LP04"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE10"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG9"
+    ],
+    "link": "https://wordwall.net/pt/resource/4418077"
+  },
+  {
+    "nome": "Ângulos (Questionário)",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Reconhecimento, comparação e classificação de ângulos",
+      "ângulos agudo, reto e obtuso"
+    ],
+    "habilidades": [
+      "EF06MA25",
+      "EF06MA26"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE8"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG9"
+    ],
+    "link": "https://wordwall.net/pt/resource/13664847"
+  },
+  {
+    "nome": "6th Grade Sports",
+    "componente": [
+      "Língua Inglesa"
+    ],
+    "conceito_explorado": [
+      "Vocabulário de esportes",
+      "identificação de modalidades esportivas",
+      "associação entre imagem e palavra",
+      "compreensão de vocabulário em inglês"
+    ],
+    "habilidades": [
+      "EF06LI16",
+      "EF06LI17"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://wordwall.net/pt/resource/6083601/english-be-going-to/6th-grade-sports"
+  },
+  {
+    "nome": "Equações Lógicas",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Álgebra básica",
+      "resolução de equações",
+      "sistemas de relações",
+      "raciocínio lógico",
+      "dedução e identificação de padrões"
+    ],
+    "habilidades": [
+      "EF07MA13",
+      "EF07MA14"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://www.geniol.com.br/logica/equacoes-logicas/"
+  },
+  {
+    "nome": "Problemas de Lógica – Básico 1",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Raciocínio lógico",
+      "dedução",
+      "análise de pistas",
+      "organização de informações",
+      "resolução de problemas"
+    ],
+    "habilidades": [
+      "EF06MA01",
+      "EF06MA24"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE6",
+      "CE8"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG7"
+    ],
+    "link": "https://www.geniol.com.br/logica/problemas/basico-1/"
+  },
+  {
+    "nome": "Múltiplos e Divisores de Números Naturais",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Múltiplos",
+      "divisores",
+      "números primos",
+      "critérios de divisibilidade e fatoração"
+    ],
+    "habilidades": [
+      "EF06MA05",
+      "EF06MA06"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/matematica/mmc/multiplos-e-divisores-de-numeros-naturais?o=ADshared"
+  },
+  {
+    "nome": "MMC – Mínimo Múltiplo Comum",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Fatoração",
+      "múltiplos",
+      "cálculo do MMC e resolução de problemas"
+    ],
+    "habilidades": [
+      "EF06MA06",
+      "EF07MA01"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/matematica/mmc-fatoracao/mmc-minimo-multiplo-comum?o=ADshared"
+  },
+  {
+    "nome": "MDC – Máximo Divisor Comum",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Divisores",
+      "fatoração",
+      "cálculo do MDC e resolução de problemas"
+    ],
+    "habilidades": [
+      "EF06MA06",
+      "EF07MA01"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/matematica/mdc-fatoracao/mdc-maximo-divisor-comum?o=ADshared"
+  },
+  {
+    "nome": "EquaSnake",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Equações do 1º grau",
+      "incógnitas",
+      "resolução de equações e raciocínio algébrico"
+    ],
+    "habilidades": [
+      "EF07MA13",
+      "EF07MA14"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://ferramentaseducativas.com.br/jogos/equasnake"
+  },
+  {
+    "nome": "Equality Explorer (PhET)",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Igualdade",
+      "equivalência",
+      "equações",
+      "propriedades da igualdade e resolução de equações"
+    ],
+    "habilidades": [
+      "EF07MA13",
+      "EF07MA14"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://phet.colorado.edu/pt_BR/simulations/equality-explorer"
+  },
+  {
+    "nome": "Balancing Act (PhET)",
+    "componente": [
+      "Ciências",
+      "Física"
+    ],
+    "conceito_explorado": [
+      "Equilíbrio de forças",
+      "torque",
+      "massa",
+      "distância",
+      "proporcionalidade e momentos"
+    ],
+    "habilidades": [
+      "EF09CI07"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://phet.colorado.edu/en/simulations/balancing-act"
+  },
+  {
+    "nome": "Sistema Solar",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Identificação dos planetas do Sistema Solar",
+      "características dos corpos celestes",
+      "ordem dos planetas e localização da Terra no Sistema Solar"
+    ],
+    "habilidades": [
+      "EF05CI10",
+      "EF05CI11"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias-geografia/sistema-solar-planeta/sistema-solar?o=ADshared"
+  },
+  {
+    "nome": "Estados Físicos da Matéria",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Identificação dos estados físicos da matéria (sólido, líquido e gasoso)",
+      "propriedades dos materiais e mudanças de estado físico"
+    ],
+    "habilidades": [
+      "EF04CI01",
+      "EF04CI02"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias/estados-fisicos/estados-fisicos?o=ADshared"
+  },
+  {
+    "nome": "Sistema Esquelético",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Estrutura e função do sistema esquelético",
+      "identificação dos principais ossos",
+      "esqueleto axial e apendicular",
+      "sustentação, proteção e locomoção do corpo humano"
+    ],
+    "habilidades": [
+      "EF06CI09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias/sistema-esqueletico-esqueleto-esqueleto-axial-esqueleto-apendicular-funcao-do-sistema-esqueletico/sistema-esqueletico?o=ADshared"
+  },
+  {
+    "nome": "Biomas",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Identificação dos biomas brasileiros",
+      "características da fauna, flora, clima e vegetação",
+      "conservação da biodiversidade"
+    ],
+    "habilidades": [
+      "EF07CI07",
+      "EF07CI08"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE7"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias/biomas/biomas-2375?o=ADshared"
+  },
+  {
+    "nome": "Plano Cartesiano e Coordenadas Cartesianas",
+    "componente": [
+      "Matemática"
+    ],
+    "conceito_explorado": [
+      "Localização de pontos no plano cartesiano",
+      "pares ordenados",
+      "leitura e representação de coordenadas",
+      "orientação espacial"
+    ],
+    "habilidades": [
+      "EF06MA16"
+    ],
+    "competencia_especifica": [
+      "CE2",
+      "CE3",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/matematica/plano-cartesiano-coordenadas-par-ordenado-coordenadas-cartesianas/plano-cartesiano-e-coordenadas-cartesianas?o=ADshared"
+  },
+  {
+    "nome": "Sistema Endócrino",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Glândulas endócrinas",
+      "hormônios",
+      "funções do sistema endócrino",
+      "integração entre os sistemas do corpo humano e manutenção da homeostase"
+    ],
+    "habilidades": [
+      "EF06CI09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias/sistema-endocrino/sistema-endocrino?o=ADshared"
+  },
+  {
+    "nome": "Sujeitos",
+    "componente": [
+      "Língua Portuguesa"
+    ],
+    "conceito_explorado": [
+      "Identificação dos tipos de sujeito (simples, composto, oculto, indeterminado e oração sem sujeito)",
+      "análise sintática"
+    ],
+    "habilidades": [
+      "EF08LP06"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/lingua-portuguesa/sujeito-termos-essenciais/sujeitos?o=ADshared"
+  },
+  {
+    "nome": "Sistema Endócrino",
+    "componente": [
+      "Ciências"
+    ],
+    "conceito_explorado": [
+      "Glândulas endócrinas",
+      "hormônios",
+      "funções do sistema endócrino e integração entre os sistemas do corpo humano"
+    ],
+    "habilidades": [
+      "EF06CI09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias/sistema-endocrino/sistema-endocrino?o=ADshared"
+  },
+  {
+    "nome": "Aposto e Vocativo",
+    "componente": [
+      "Língua Portuguesa"
+    ],
+    "conceito_explorado": [
+      "Identificação e uso do aposto e do vocativo",
+      "análise sintática",
+      "pontuação e efeitos de sentido"
+    ],
+    "habilidades": [
+      "EF08LP07"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/lingua-portuguesa/aposto-vocativo/aposto-e-vocativo-5464?o=ADshared"
+  },
+  {
+    "nome": "Advérbios",
+    "componente": [
+      "Língua Portuguesa"
+    ],
+    "conceito_explorado": [
+      "Identificação e classificação dos advérbios",
+      "circunstâncias de tempo, lugar, modo, intensidade, afirmação, negação e dúvida",
+      "efeitos de sentido produzidos pelos advérbios"
+    ],
+    "habilidades": [
+      "EF07LP09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/lingua-portuguesa/adverbios/adverbios?o=ADshared"
+  },
+  {
+    "nome": "Advérbios",
+    "componente": [
+      "Língua Portuguesa"
+    ],
+    "conceito_explorado": [
+      "Identificação e classificação dos advérbios",
+      "circunstâncias de tempo, lugar, modo, intensidade, afirmação, negação e dúvida",
+      "efeitos de sentido dos advérbios na construção dos enunciados"
+    ],
+    "habilidades": [
+      "EF07LP09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/lingua-portuguesa/adverbios/adverbios?o=ADshared"
+  },
+  {
+    "nome": "Conceitos Populacionais",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Conceitos de população absoluta, relativa, densidade demográfica",
+      "crescimento vegetativo, natalidade, mortalidade e migração"
+    ],
+    "habilidades": [
+      "EF07GE01",
+      "EF07GE02"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/populacao-demografia/conceitos-populacionais?o=ADshared"
+  },
+  {
+    "nome": "População Brasileira",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Distribuição da população brasileira",
+      "dinâmica demográfica",
+      "urbanização e indicadores populacionais"
+    ],
+    "habilidades": [
+      "EF07GE03",
+      "EF07GE04"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia-historia/populacao-demografia-brasil/populacao-brasileira?o=ADshared"
+  },
+  {
+    "nome": "Globalização",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Globalização",
+      "redes",
+      "fluxos econômicos, culturais e tecnológicos",
+      "integração mundial"
+    ],
+    "habilidades": [
+      "EF09GE05",
+      "EF09GE06"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/globalizacao-multipolaridade/globalizacao?o=ADshared"
+  },
+  {
+    "nome": "As Transformações no Mundo do Trabalho",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Revolução Industrial",
+      "mudanças nas relações de trabalho",
+      "industrialização e tecnologia"
+    ],
+    "habilidades": [
+      "EF08GE07"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/revolucao-industrial/as-transformacoes-no-mundo-do-trabalho?o=ADshared"
+  },
+  {
+    "nome": "O Território Brasileiro",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Formação do território brasileiro",
+      "expansão territorial",
+      "fronteiras e organização do espaço geográfico"
+    ],
+    "habilidades": [
+      "EF07GE05"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/brasil-formacao-territorio-brasileiro/o-territorio-brasileiro?o=ADshared"
+  },
+  {
+    "nome": "Geopolítica",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Guerra Fria",
+      "bipolaridade",
+      "nova ordem mundial",
+      "conflitos e relações internacionais"
+    ],
+    "habilidades": [
+      "EF09GE08",
+      "EF09GE09"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/geopolitica-guerra-fria-bipolaridade-ordem-mundial/geopolitica?o=ADshared"
+  },
+  {
+    "nome": "Capitalismo e Socialismo",
+    "componente": [
+      "Geografia",
+      "História"
+    ],
+    "conceito_explorado": [
+      "Sistemas econômicos",
+      "modos de produção",
+      "organização política e econômica"
+    ],
+    "habilidades": [
+      "EF09GE02",
+      "EF09HI10"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia-historia/capitalismo-socialismo-comunismo/capitalismo-e-socialismo-3801?o=ADshared"
+  },
+  {
+    "nome": "Agricultura",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Agricultura tradicional e moderna",
+      "produção agrícola",
+      "uso da terra e impactos ambientais"
+    ],
+    "habilidades": [
+      "EF06GE06"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/agricultura/agricultura-2642?o=ADshared"
+  },
+  {
+    "nome": "Regiões Polares",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Ártico",
+      "Antártida",
+      "clima polar",
+      "biodiversidade e importância ambiental"
+    ],
+    "habilidades": [
+      "EF08GE23"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/artico-antartida-continente-polo-norte-polo-sul/regioes-polares?o=ADshared"
+  },
+  {
+    "nome": "Descarte Sustentável de Eletrônicos",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Lixo eletrônico",
+      "sustentabilidade",
+      "logística reversa e impactos ambientais"
+    ],
+    "habilidades": [
+      "EF08GE16"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/educacao/descarte-sustentavel-de-eletronico?o=ADshared"
+  },
+  {
+    "nome": "Desmatamento",
+    "componente": [
+      "Ciências",
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Desmatamento",
+      "queimadas",
+      "conservação ambiental",
+      "impactos sobre a biodiversidade"
+    ],
+    "habilidades": [
+      "EF07CI08",
+      "EF07GE11"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE7"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias-geografia/queimadas-desmatamento/desmatamento-2544?o=ADshared"
+  },
+  {
+    "nome": "Tempo de Decomposição dos Materiais",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Resíduos sólidos",
+      "tempo de decomposição",
+      "educação ambiental e consumo consciente"
+    ],
+    "habilidades": [
+      "EF08GE16"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/decomposicao-educacao-meio-ambiente/tempo-de-decomposicao-dos-materiais-2541?o=ADshared"
+  },
+  {
+    "nome": "Reciclagem",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Coleta seletiva",
+      "reciclagem",
+      "reutilização",
+      "sustentabilidade e preservação ambiental"
+    ],
+    "habilidades": [
+      "EF08GE16"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE5",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/reciclagem-meio-ambiente-educacao/reciclagem-2494?o=ADshared"
+  },
+  {
+    "nome": "Ritmos Musicais Brasileiros",
+    "componente": [
+      "Artes"
+    ],
+    "conceito_explorado": [
+      "Identificação dos ritmos musicais brasileiros",
+      "patrimônio cultural",
+      "diversidade cultural e manifestações artísticas"
+    ],
+    "habilidades": [
+      "EF69AR31"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE3",
+      "CE5"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG3",
+      "CG4",
+      "CG6"
+    ],
+    "link": "https://atividade.digital/jogos/historia-artes-lingua-portuguesa-geografia-ciencias/ritmos-musica-brasileira/ritmos-musicais-brasileiros-2479?o=ADshared"
+  },
+  {
+    "nome": "Europa – Características Físico-Naturais e População",
+    "componente": [
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Aspectos físicos da Europa",
+      "relevo, clima, vegetação, hidrografia",
+      "população e organização do espaço geográfico"
+    ],
+    "habilidades": [
+      "EF09GE07"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE4",
+      "CE6"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5"
+    ],
+    "link": "https://atividade.digital/jogos/geografia/europa-aspectos-geograficos-geografia-clima-vegetacao-hidrografia/europa-caracteristicas-fisico-naturais-e-populacao-9-ano?o=ADshared"
+  },
+  {
+    "nome": "Poluição dos Rios",
+    "componente": [
+      "Ciências",
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Poluição hídrica",
+      "preservação dos recursos hídricos",
+      "impactos ambientais e uso sustentável da água"
+    ],
+    "habilidades": [
+      "EF07CI08",
+      "EF06GE11"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE7"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias-geografia/meio-ambiente-tecnologia-poluicao/poluicao-dos-rios"
+  },
+  {
+    "nome": "Educação Ambiental",
+    "componente": [
+      "Ciências",
+      "Geografia"
+    ],
+    "conceito_explorado": [
+      "Sustentabilidade",
+      "preservação ambiental",
+      "consumo consciente",
+      "responsabilidade socioambiental e cidadania"
+    ],
+    "habilidades": [
+      "EF07CI08",
+      "EF08GE16"
+    ],
+    "competencia_especifica": [
+      "CE1",
+      "CE2",
+      "CE3",
+      "CE7"
+    ],
+    "competencia_geral": [
+      "CG1",
+      "CG2",
+      "CG4",
+      "CG5",
+      "CG10"
+    ],
+    "link": "https://atividade.digital/jogos/ciencias-geografia-biologia/educacao-geagaa-icta-ufopa-meio-ambiente/educacao-ambiental?o=ADshared"
+  }
+]
