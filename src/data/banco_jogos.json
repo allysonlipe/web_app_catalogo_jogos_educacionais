@@ -452,34 +452,6 @@
     "link": "https://atividade.digital/jogos/matematica/plano-cartesiano-coordenadas-par-ordenado-coordenadas-cartesianas/plano-cartesiano-e-coordenadas-cartesianas?o=ADshared"
   },
   {
-    "nome": "Sistema Endócrino",
-    "componente": [
-      "Ciências"
-    ],
-    "conceito_explorado": [
-      "Glândulas endócrinas",
-      "hormônios",
-      "funções do sistema endócrino",
-      "integração entre os sistemas do corpo humano e manutenção da homeostase"
-    ],
-    "habilidades": [
-      "EF06CI09"
-    ],
-    "competencia_especifica": [
-      "CE1",
-      "CE2",
-      "CE3",
-      "CE5"
-    ],
-    "competencia_geral": [
-      "CG1",
-      "CG2",
-      "CG4",
-      "CG5"
-    ],
-    "link": "https://atividade.digital/jogos/ciencias/sistema-endocrino/sistema-endocrino?o=ADshared"
-  },
-  {
     "nome": "Sujeitos",
     "componente": [
       "Língua Portuguesa"
@@ -516,7 +488,7 @@
       "funções do sistema endócrino e integração entre os sistemas do corpo humano"
     ],
     "habilidades": [
-      "EF06CI09"
+      "EF08CI08"
     ],
     "competencia_especifica": [
       "CE1",
@@ -567,37 +539,10 @@
     "conceito_explorado": [
       "Identificação e classificação dos advérbios",
       "circunstâncias de tempo, lugar, modo, intensidade, afirmação, negação e dúvida",
-      "efeitos de sentido produzidos pelos advérbios"
-    ],
-    "habilidades": [
-      "EF07LP09"
-    ],
-    "competencia_especifica": [
-      "CE1",
-      "CE2",
-      "CE3",
-      "CE5"
-    ],
-    "competencia_geral": [
-      "CG1",
-      "CG2",
-      "CG4",
-      "CG5"
-    ],
-    "link": "https://atividade.digital/jogos/lingua-portuguesa/adverbios/adverbios?o=ADshared"
-  },
-  {
-    "nome": "Advérbios",
-    "componente": [
-      "Língua Portuguesa"
-    ],
-    "conceito_explorado": [
-      "Identificação e classificação dos advérbios",
-      "circunstâncias de tempo, lugar, modo, intensidade, afirmação, negação e dúvida",
       "efeitos de sentido dos advérbios na construção dos enunciados"
     ],
     "habilidades": [
-      "EF07LP09"
+      "EF69LP03","EF67LP06"
     ],
     "competencia_especifica": [
       "CE1",

@@ -1,8 +1,33 @@
+import Jogos from '../data/banco_jogos.json'
+
+const totalJogos = Jogos.length
+
+const componenteSet = new Set<string>()
+const habilidadeSet = new Set<string>()
+
+Jogos.forEach((j: any) => {
+    const comps = Array.isArray(j.componente)
+        ? j.componente
+        : typeof j.componente === 'string'
+        ? j.componente.split(/[;,|\/]+/).map((s: string) => s.trim())
+        : []
+    comps.forEach((c: string) => c && componenteSet.add(c))
+
+    const habs = Array.isArray(j.habilidades)
+        ? j.habilidades
+        : typeof j.habilidades === 'string'
+        ? j.habilidades.split(/[;,|\/]+/).map((s: string) => s.trim())
+        : []
+    habs.forEach((h: string) => h && habilidadeSet.add(h))
+})
+
+const totalComponentes = componenteSet.size
+const totalHabilidades = habilidadeSet.size
 
 const catalogStats = [
-    { value: '40', label: 'jogos cadastrados' },
-    { value: '8', label: 'componentes curriculares' },
-    { value: '45', label: 'habilidades BNCC contempladas' },
+    { value: totalJogos, label: 'jogos cadastrados' },
+    { value: totalComponentes, label: 'componentes curriculares' },
+    { value: totalHabilidades, label: 'habilidades BNCC contempladas' },
 ]
 
 function Home() {
